@@ -10,7 +10,7 @@ terraform {
 
   # edit the bucket =" and "region =" to appropriate values
   backend "s3" {
-    bucket       = "terraform-state-aaronmcd"
+    bucket       = "terraformclass1212"
     key          = "actions/state"
     region       = "us-east-1"
     use_lockfile = true
